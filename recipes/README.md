@@ -26,7 +26,7 @@ pnpm test       # parser tests against samples/*.pdf
 pnpm build      # static site in dist/
 ```
 
-`dist/` is a static site that can be hosted anywhere (GitHub Pages, Netlify, Cloudflare Pages…).
+`dist/` is a static site. `.github/workflows/deploy-recipes.yml` builds it and deploys it to GitHub Pages on every push that changes `recipes/`.
 To install it on a phone, open the hosted URL and choose **Add to Home Screen**.
 
 ## How PDF reading works
